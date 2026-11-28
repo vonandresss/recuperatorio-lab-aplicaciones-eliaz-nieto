@@ -1,6 +1,6 @@
 # recuperatorio-lab-aplicaciones-eliaz-nieto
 
-README – Icy Tower: Adaptación Institucional Nicolás Copérnico
+READMEEE – Icy Tower: Adaptación Institucional Nicolás Copérnico
 
 Cambios realizados en el proyecto
 
